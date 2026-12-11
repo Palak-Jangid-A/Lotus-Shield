@@ -1,0 +1,1 @@
+# SOLARGUARD AI API routes
